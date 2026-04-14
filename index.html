@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Growth OS for 100Hires</title>
+  <meta name="description" content="A practical acquisition and conversion plan for 100Hires.">
+  <meta property="og:title" content="Growth OS for 100Hires">
+  <meta property="og:description" content="A practical acquisition and conversion plan for 100Hires.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root,[data-theme="light"]{
+      --text-xs:clamp(.75rem,.7rem + .25vw,.875rem);
+      --text-sm:clamp(.875rem,.8rem + .35vw,1rem);
+      --text-base:clamp(1rem,.95rem + .25vw,1.05rem);
+      --text-lg:clamp(1.125rem,1rem + .75vw,1.4rem);
+      --text-xl:clamp(1.6rem,1.2rem + 1.6vw,2.35rem);
+      --text-2xl:clamp(2.3rem,1.4rem + 3vw,4.2rem);
+      --space-1:.25rem;--space-2:.5rem;--space-3:.75rem;--space-4:1rem;--space-5:1.25rem;--space-6:1.5rem;--space-8:2rem;--space-10:2.5rem;--space-12:3rem;--space-16:4rem;--space-20:5rem;
+      --color-bg:#f7f3ee;--color-surface:#fcfbf8;--color-surface-2:#f3efe8;--color-border:#d9d0c4;--color-text:#221f19;--color-text-muted:#6d665c;--color-primary:#0c6765;--color-primary-2:#d9ece9;--color-inverse:#fffdfa;
+      --radius-sm:.45rem;--radius-md:.75rem;--radius-lg:1rem;--radius-xl:1.4rem;--radius-full:999px;
+      --shadow-sm:0 1px 2px rgba(20,18,12,.06);--shadow-md:0 12px 30px rgba(20,18,12,.08);
+      --font-display:'Libre Baskerville', Georgia, serif;--font-body:'Inter', Arial, sans-serif;
+      --content:1160px;
+    }
+    [data-theme="dark"]{
+      --color-bg:#171512;--color-surface:#1e1b17;--color-surface-2:#26221d;--color-border:#3a342d;--color-text:#ece5db;--color-text-muted:#b4aa9c;--color-primary:#6eb7b0;--color-primary-2:#233533;--color-inverse:#171512;--shadow-sm:0 1px 2px rgba(0,0,0,.25);--shadow-md:0 12px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:var(--font-body);font-size:var(--text-base);line-height:1.65;background:var(--color-bg);color:var(--color-text);-webkit-font-smoothing:antialiased}
+    a{text-decoration:none;color:inherit} img,svg{max-width:100%;display:block} button{font:inherit}
+    .container{width:min(calc(100% - 2rem), var(--content));margin-inline:auto}
+    .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:var(--color-primary);color:var(--color-inverse);padding:.75rem 1rem;border-radius:var(--radius-md);z-index:100}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(247,243,238,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(34,31,25,.08)} [data-theme="dark"] .topbar{background:rgba(23,21,18,.88);border-bottom-color:rgba(236,229,219,.08)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}.brand{display:flex;align-items:center;gap:.8rem;font-weight:700;font-size:var(--text-sm)} .logo{width:38px;height:38px;color:var(--color-primary)}
+    .menu{display:flex;gap:1.2rem;color:var(--color-text-muted);font-size:var(--text-sm)} .menu a:hover{color:var(--color-text)}
+    .toggle{width:44px;height:44px;border-radius:999px;border:1px solid rgba(34,31,25,.1);background:var(--color-surface);display:grid;place-items:center;cursor:pointer}
+    .hero{padding:clamp(3rem,8vw,6rem) 0 3rem}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:end}.eyebrow{display:inline-block;margin-bottom:1rem;font-size:var(--text-xs);letter-spacing:.16em;text-transform:uppercase;color:var(--color-primary);font-weight:700}
+    h1,h2{font-family:var(--font-display);line-height:1.08;margin:0}.hero h1{font-size:var(--text-2xl);max-width:11ch}.hero p{max-width:35ch;color:var(--color-text-muted);font-size:var(--text-lg);margin:1.1rem 0 0}
+    .hero-card,.panel,.card,.table-wrap{background:var(--color-surface);border:1px solid rgba(34,31,25,.1);box-shadow:var(--shadow-sm)} [data-theme="dark"] .hero-card,[data-theme="dark"] .panel,[data-theme="dark"] .card,[data-theme="dark"] .table-wrap{border-color:rgba(236,229,219,.1)}
+    .hero-card{padding:1.5rem;border-radius:var(--radius-xl)} .chips{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}.chip{padding:.45rem .8rem;border-radius:999px;background:var(--color-surface-2);font-size:var(--text-xs);border:1px solid rgba(34,31,25,.06)}
+    .stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin-top:1.25rem}.stat{padding:1rem;border-radius:var(--radius-lg);background:var(--color-surface-2)} .stat b{display:block;font-family:var(--font-display);font-size:var(--text-xl)} .stat span{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-muted)}
+    section{padding:clamp(2.5rem,7vw,5rem) 0}.section-head{display:grid;grid-template-columns:4fr 8fr;gap:2rem;align-items:start;margin-bottom:1.5rem}.kicker{display:inline-block;margin-bottom:.8rem;font-size:var(--text-xs);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--color-primary)} h2{font-size:var(--text-xl)} .section-intro{color:var(--color-text-muted);max-width:42ch}
+    .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{padding:1.25rem;border-radius:var(--radius-lg)} .card h3{margin:0 0 .75rem;font-size:1.12rem;line-height:1.25}.card p,.list p{margin:0;color:var(--color-text-muted);font-size:var(--text-sm)}
+    .list{display:grid;gap:1rem}.list-item{padding-bottom:1rem;border-bottom:1px solid rgba(34,31,25,.08)} [data-theme="dark"] .list-item{border-bottom-color:rgba(236,229,219,.08)} .list-item h3{margin:0 0 .45rem;font-size:1.12rem}
+    .table-wrap{border-radius:var(--radius-xl);overflow:auto}.table-wrap table{width:100%;border-collapse:collapse;font-size:var(--text-sm)} .table-wrap th,.table-wrap td{padding:1rem;text-align:left;vertical-align:top} .table-wrap th{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-muted);background:var(--color-surface-2)} .table-wrap tr+tr td{border-top:1px solid rgba(34,31,25,.08)} [data-theme="dark"] .table-wrap tr+tr td{border-top-color:rgba(236,229,219,.08)}
+    .cta{padding:1.5rem;border-radius:var(--radius-xl);background:var(--color-primary);color:var(--color-inverse);display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;box-shadow:var(--shadow-md)} .cta p{margin:.35rem 0 0;color:rgba(255,253,250,.85)} .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1rem;border-radius:999px;background:var(--color-inverse);color:var(--color-primary);font-weight:700}
+    footer{padding:2rem 0 3rem;border-top:1px solid rgba(34,31,25,.08);color:var(--color-text-muted);font-size:var(--text-sm)} [data-theme="dark"] footer{border-top-color:rgba(236,229,219,.08)}
+    @media (max-width:920px){.hero-grid,.section-head,.cta{grid-template-columns:1fr}.menu{display:none}.grid-2{grid-template-columns:1fr}}
+    @media (max-width:640px){.stat-grid{grid-template-columns:1fr}.container{width:min(calc(100% - 1.25rem), var(--content))}.hero p{font-size:var(--text-base)}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="brand">
+        <svg class="logo" viewBox="0 0 48 48" fill="none" aria-label="Growth OS logo">
+          <rect x="6" y="6" width="36" height="36" rx="12" stroke="currentColor" stroke-width="2"></rect>
+          <path d="M15 29c3-8 8-12 16-13M27 14h4v4" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="18" cy="31" r="2.2" fill="currentColor"></circle>
+          <circle cx="24" cy="24" r="2.2" fill="currentColor" opacity=".72"></circle>
+          <circle cx="31" cy="18" r="2.2" fill="currentColor" opacity=".48"></circle>
+        </svg>
+        <span>Growth OS for 100Hires</span>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="#snapshot">Snapshot</a>
+        <a href="#icp">Audience</a>
+        <a href="#channels">Channels</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#assets">Assets</a>
+      </nav>
+      <button class="toggle" id="themeToggle" aria-label="Switch color mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Portfolio project · Growth marketing application</span>
+          <h1>A practical acquisition and conversion plan for 100Hires.</h1>
+          <p>This project reframes 100Hires as a bootstrapped B2B SaaS growth challenge and proposes a focused set of messaging, content, lifecycle, and conversion experiments that could compound without a large team.</p>
+          <div class="chips">
+            <span class="chip">B2B SaaS growth thinking</span>
+            <span class="chip">SEO + lifecycle + conversion</span>
+            <span class="chip">AI-assisted, human-refined</span>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <span class="kicker">Why this company</span>
+          <p style="margin:0;color:var(--color-text-muted)">100Hires presents itself as an AI-powered ATS for small businesses and startups, with a remote-first, high-ownership culture and a bias toward fast execution.</p>
+          <div class="stat-grid">
+            <div class="stat"><span>Founded</span><b>2019</b></div>
+            <div class="stat"><span>Reviews</span><b>1,500+</b></div>
+            <div class="stat"><span>Average rating</span><b>4.8 / 5</b></div>
+            <div class="stat"><span>Positioning</span><b>SMB ATS</b></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="snapshot">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Company snapshot</span>
+            <h2>What the product appears to solve</h2>
+          </div>
+          <p class="section-intro">The strongest project is not a generic portfolio. It is a useful growth artifact tailored to the type of product, buyer, and operating model 100Hires appears to have.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3>Core product</h3><p>100Hires automates recruiting workflows including email, SMS, voicemail drops, interview scheduling, and candidate scoring for hiring teams that want to move faster with less manual admin.</p></article>
+          <article class="card"><h3>Business context</h3><p>The company describes itself as fast-growing, bootstrapped, and focused on value delivery, which suggests growth work should prioritize efficiency, compounding channels, and clear ROI.</p></article>
+          <article class="card"><h3>Market signal</h3><p>High review volume and strong average ratings create useful trust assets that can be reused more intentionally across landing pages, nurture flows, and comparison content.</p></article>
+          <article class="card"><h3>Team fit</h3><p>The role framing implies an owner-operator mindset, so the most relevant sample is one that combines research, messaging, prioritization, and output rather than theory alone.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="icp">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Audience</span>
+            <h2>Ideal customer profiles</h2>
+          </div>
+          <p class="section-intro">The nearest growth wins usually come from teams with painful recruiting bottlenecks, modest budgets, and clear urgency rather than enterprise-scale procurement cycles.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3>SMB founders</h3><p>Need a simple system to organize inbound candidates quickly, without adding recruiter headcount or stitching together multiple tools.</p></article>
+          <article class="card"><h3>Recruiters at growing teams</h3><p>Care about screening speed, scheduling efficiency, and not losing candidates because follow-up is delayed or inconsistent.</p></article>
+          <article class="card"><h3>HR generalists</h3><p>Need a dependable ATS that reduces manual work and improves candidate communication while staying understandable for non-specialists.</p></article>
+          <article class="card"><h3>Operators buying for ROI</h3><p>Respond best to messaging around faster time-to-hire, reduced admin hours, and smoother candidate throughput rather than abstract AI claims.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="channels">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Opportunities</span>
+            <h2>Growth channels with the highest leverage</h2>
+          </div>
+          <p class="section-intro">A good junior growth project should show where attention should go first, not just list many channels. These are the clearest near-term bets.</p>
+        </div>
+        <div class="list panel" style="padding:1.25rem;border-radius:1rem">
+          <div class="list-item"><h3>High-intent SEO</h3><p>Build comparison and alternative pages around bottom-funnel searches such as ATS for small business, recruiting automation software, and competitor-switch intent.</p></div>
+          <div class="list-item"><h3>Use-case landing pages</h3><p>Create pages tailored to founders, staffing teams, and SMB recruiters so the homepage does not have to carry every message for every segment.</p></div>
+          <div class="list-item"><h3>Lifecycle email</h3><p>Turn reviews and product-value moments into demo follow-up, activation nudges, and re-engagement sequences that keep leads warm without adding sales friction.</p></div>
+          <div class="list-item"><h3>Founder-led social proof</h3><p>Repurpose customer proof, recruiting pain points, and workflow before-after narratives into short LinkedIn posts and visual carousels.</p></div>
+          <div class="list-item" style="border-bottom:none;padding-bottom:0"><h3>Conversion copy testing</h3><p>Test simpler value propositions centered on time saved and hiring speed rather than broad “AI-powered” positioning that many SaaS buyers now tune out.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Content system</span>
+            <h2>Sample SEO and content cluster</h2>
+          </div>
+          <p class="section-intro">This section turns strategy into visible outputs. It shows I can move from diagnosis to asset planning quickly.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Theme</th><th>Search intent</th><th>Example asset</th><th>Business goal</th></tr></thead>
+            <tbody>
+              <tr><td>ATS for SMBs</td><td>Bottom-funnel software evaluation</td><td>Best ATS for small businesses: what to look for in 2026</td><td>Capture solution-aware demand</td></tr>
+              <tr><td>Hiring workflow automation</td><td>Pain-point education</td><td>Where recruiters lose time in the screening-to-scheduling stage</td><td>Create problem awareness</td></tr>
+              <tr><td>Candidate follow-up speed</td><td>Operational optimization</td><td>Checklist: faster follow-up without extra recruiter hours</td><td>Bridge content to demos</td></tr>
+              <tr><td>Competitor alternatives</td><td>Switch intent</td><td>Alternative pages comparing speed, simplicity, and automation depth</td><td>Win high-intent traffic</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiments">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">30-day roadmap</span>
+            <h2>What I would test first</h2>
+          </div>
+          <p class="section-intro">The clearest signal of growth judgment is prioritization. These are the tests I would ship first based on likely effort-to-impact tradeoffs.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Priority</th><th>Experiment</th><th>Hypothesis</th><th>Primary metric</th></tr></thead>
+            <tbody>
+              <tr><td>P1</td><td>Rewrite hero and CTA around speed-to-hire</td><td>Clearer outcome messaging will increase demo intent from solution-aware visitors</td><td>Landing-page conversion rate</td></tr>
+              <tr><td>P2</td><td>Launch one SMB-focused use-case page</td><td>Segment-specific messaging will improve relevance and qualified demo conversions</td><td>Visit-to-demo rate</td></tr>
+              <tr><td>P3</td><td>Create 3 bottom-funnel SEO pages</td><td>Comparison intent can bring smaller-volume but higher-quality traffic</td><td>Organic conversions</td></tr>
+              <tr><td>P4</td><td>Build a 4-email demo nurture sequence</td><td>Review-backed follow-up will recover leads that do not book or respond immediately</td><td>Email reply or booked-demo rate</td></tr>
+              <tr><td>P5</td><td>Post one founder-led LinkedIn insight series</td><td>Short educational content can improve trust and create remarketing audiences</td><td>Engagement and assisted visits</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="assets">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="kicker">Sample assets</span>
+            <h2>Copy examples I would ship quickly</h2>
+          </div>
+          <p class="section-intro">This is where strategy becomes execution. I wanted the project to show actual outputs, not just observations.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3>Homepage headline directions</h3><p>1. Hire faster without adding recruiting admin.<br>2. The ATS built for small teams that need speed, not complexity.<br>3. Automate follow-ups, scheduling, and scoring in one recruiting workflow.</p></article>
+          <article class="card"><h3>Demo nurture email</h3><p><strong>Subject:</strong> Still evaluating your recruiting workflow?<br><br>When hiring slows down, it is usually not because teams lack candidates. It is because follow-up, scheduling, and screening become manual bottlenecks. 100Hires helps small teams automate those steps so they can move candidates forward faster.</p></article>
+          <article class="card"><h3>LinkedIn hooks</h3><p>“Most hiring teams do not have a candidate problem. They have a follow-up speed problem.”<br><br>“AI in hiring is only useful when it removes admin, not when it adds complexity.”</p></article>
+          <article class="card"><h3>Human + AI workflow</h3><p>I would use AI for first-pass research synthesis, headline exploration, and formatting speed, then apply human judgment for ICP relevance, message clarity, prioritization, and fact-checking.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta">
+          <div>
+            <span class="kicker" style="color:rgba(255,253,250,.85)">Next step</span>
+            <h2 style="margin-top:.15rem">This project is designed to show how I think, not just what I can format.</h2>
+            <p>I would expand this into channel research, wireframes, keyword mapping, and a richer experiment backlog as the next iteration.</p>
+          </div>
+          <a class="btn" href="https://github.com/FNGK/100Hires" target="_blank" rel="noopener noreferrer">View required repo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Built as an independent portfolio project for the 100Hires growth marketing application process. Public, portable, and designed to demonstrate research, synthesis, and execution.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const root=document.documentElement;
+      const btn=document.getElementById('themeToggle');
+      let theme=window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      function icon(){
+        btn.innerHTML = theme==='dark'
+          ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>'
+          : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>';
+      }
+      root.setAttribute('data-theme', theme); icon();
+      btn.addEventListener('click', function(){ theme = theme==='dark' ? 'light' : 'dark'; root.setAttribute('data-theme', theme); icon(); });
+    })();
+  </script>
+</body>
+</html>
