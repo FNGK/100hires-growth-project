@@ -59,7 +59,7 @@ Curated **practitioner** voices: operators who ship systems, tools, or repeatabl
 ## 5. Lily Ray
 
 - **Role:** SEO strategist; public audits and research on search quality and algorithm updates.
-- **LinkedIn:** https://www.linkedin.com/in/lily-ray/
+- **LinkedIn:** https://www.linkedin.com/in/lily-ray-44755615/
 - **Site / portfolio:** https://www.lilyray.nyc/
 - **Why here:** Ground-truths hype against **measurable SERP behavior** and quality—critical for editorial standards when AI accelerates publishing velocity.
 - **Last reviewed:** 2026-04-18
@@ -92,7 +92,7 @@ Curated **practitioner** voices: operators who ship systems, tools, or repeatabl
 ## 9. Eli Schwartz
 
 - **Role:** Product-led SEO consultant; author (*Product-Led SEO*).
-- **LinkedIn:** https://www.linkedin.com/in/eli5schwartz/
+- **LinkedIn:** https://www.linkedin.com/in/schwartze/
 - **Site:** https://www.elischwartz.co/
 - **Why here:** Product- and intent-led framing keeps AI content tied to **inventory, ICP, and markets**—avoids empty traffic from AI-generated articles.
 - **Last reviewed:** 2026-04-18
